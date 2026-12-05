@@ -1,4 +1,4 @@
-Hi, I'm Cedric Soriano 👋
+Hi, I'm Cedric Soriano
 
 BSIT student at Laguna University, majoring in System Development.
 
